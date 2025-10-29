@@ -4,11 +4,11 @@ A minimal Pomodoro timer app for Android built with Jetpack Compose and Clean Ar
 
 ## Features
 
-- ⏱️ Circular progress timer with focus and break modes
-- 🎨 Dark/Light theme support with neutral color palette
-- ⚙️ Customizable focus and break durations
-- 🔔 Custom alarm sound selection
-- 📳 Vibration support
+- Circular progress timer with focus and break modes
+- Dark and light theme support
+- Customizable focus and break durations
+- Custom alarm sound selection
+- Vibration support
 
 ## Tech Stack
 
